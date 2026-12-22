@@ -17,7 +17,7 @@ export const personalDetails = {
     ],
     location: "Cincinnati, OH",
     facts: [
-        { label: "Role", value: "Backend Engineer · prev. CRED" },
+        { label: "Role", value: "Full-stack AI Engineer · prev. CRED" },
         { label: "Education", value: "MEng CS — University of Cincinnati" },
         { label: "Location", value: "Cincinnati, OH, USA" },
         { label: "Focus", value: "Java · Distributed Systems · AI" },
@@ -49,37 +49,50 @@ export const personalDetails = {
 export const skills = [
     {
         category: "Languages",
-        items: ["Java", "Python", "JavaScript", "C", "C++", "C#", "SQL"],
+        items: ["Java", "Python", "TypeScript", "JavaScript", "SQL", "C", "C++", "C#", "HTML", "CSS"],
         icon: Code,
     },
     {
         category: "Frameworks & Libraries",
-        items: ["Spring Boot", "Hibernate", "JPA", "RESTful APIs", "Microservices", "Kafka", "OAuth2", "React.js", "Node.js", "HTML", "CSS", "JWT"],
+        items: ["Spring Boot", "Hibernate", "JPA", "Node.js", "React.js", "Vite", "Tailwind CSS", "ASP.NET", "Deno", "Apache Kafka"],
         icon: Server,
     },
     {
         category: "Databases",
-        items: ["MongoDB", "MySQL", "PostgreSQL", "Oracle", "SQL Server", "Redis"],
+        items: ["PostgreSQL", "MongoDB", "SQL Server", "MySQL", "Oracle", "Redis"],
         icon: Database,
     },
     {
         category: "DevOps & Cloud",
-        items: ["AWS (EC2, S3, Lambda)", "Docker", "Kubernetes", "Jenkins", "CI/CD"],
+        items: ["AWS (EC2, S3, Lambda)", "Azure", "Supabase", "Docker", "Kubernetes", "Jenkins", "CI/CD", "Grafana", "Prometheus", "New Relic"],
         icon: Layers,
     },
     {
         category: "Tools & Practices",
-        items: ["Git", "GitHub", "Jira", "Confluence", "Postman", "Swagger", "JUnit", "Mockito", "Design Patterns", "Agile/Scrum"],
+        items: ["Git", "GitHub", "Postman", "Swagger", "JUnit", "Mockito", "Vitest", "Jira", "Confluence", "Claude Code", "GitHub Copilot", "Codex", "Agile/Scrum"],
         icon: Terminal,
     },
     {
         category: "Core CS Foundations",
-        items: ["Data Structures & Algorithms (DSA)", "System Design"],
+        items: ["Data Structures & Algorithms (DSA)", "System Design", "Design Patterns", "RESTful APIs", "Microservices", "Webhooks", "Event-Driven Architecture", "Row-Level Security", "OAuth2", "JWT", "OOP"],
         icon: Brain,
     },
 ]
 
 export const experience = [
+    {
+        company: "Vessel Investment Group, LLC",
+        role: "Full-stack AI Engineer Intern",
+        logo: "/logos/vessel.png",
+        logoMono: true,
+        duration: "Nov 2026 – Present",
+        location: "Columbus, OH",
+        description: [
+            "Built and deployed an event-driven meeting-ingestion pipeline using Supabase Edge Functions (Deno), PostgreSQL, Cron Jobs, TypeScript, REST Webhooks, and the Claude API, automating CRM activity logging and follow-up task generation, reducing manual post-meeting data entry by (≈ 80–90%) with notes logged within 5 minutes of recording.",
+            "Implemented secure multi-user API key management (Supabase Vault), idempotent processing, row-level security, privacy controls, and scheduled batch jobs, validated with 135 automated unit and integration tests across 3 serverless functions.",
+        ],
+        tech: ["TypeScript", "Supabase", "Deno", "PostgreSQL", "Claude API", "Webhooks", "Cron Jobs", "Row-Level Security"],
+    },
     {
         company: "Innominds Software Pvt. Ltd. (Deputed to CRED)",
         role: "Software Engineer",

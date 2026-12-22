@@ -6,8 +6,8 @@ import { MaskLines } from "@/components/ui/mask-lines"
 import { experience } from "@/data/portfolio"
 import { LogoMark } from "@/components/ui/logo-mark"
 
-// Outcome figures like "90%", "20+", "<0.1%", "≈3s" get highlighted so impact is scannable
-const METRIC = /((?:[<≈~]\s?)?\d+(?:\.\d+)?(?:%|\+|s\b))/g
+// Outcome figures like "90%", "≈ 80–90%", "20+", "<0.1%", "≈3s" get highlighted so impact is scannable
+const METRIC = /((?:[<≈~]\s?)?\d+(?:\.\d+)?(?:[–-]\d+(?:\.\d+)?)?(?:%|\+|s\b))/g
 
 function Emphasize({ text }: { text: string }) {
     return (
