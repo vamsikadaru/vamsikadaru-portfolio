@@ -28,7 +28,7 @@ Backend software engineer with experience designing, building, and scaling produ
 **Full-stack AI Engineer Intern — Vessel Investment Group, LLC**
 *Nov 2026 – Present*
 
-* Built and deployed an event-driven meeting-ingestion pipeline using Supabase Edge Functions (Deno), PostgreSQL, Cron Jobs, TypeScript, REST Webhooks, and the Claude API, automating CRM activity logging and follow-up task generation, reducing manual post-meeting data entry by (≈ 80–90%) with notes logged within 5 minutes of recording.
+* Built and deployed an event-driven meeting-ingestion pipeline integrating the Granola API, using Supabase Edge Functions, PostgreSQL, Cron Jobs, TypeScript, REST Webhooks, and the Claude API, automating CRM activity logging and follow-up task generation, reducing manual post-meeting data entry by (≈ 80–90%) with notes logged within 5 minutes of recording.
 * Implemented secure multi-user API key management (Supabase Vault), idempotent processing, row-level security, privacy controls, and scheduled batch jobs, validated with 135 automated unit and integration tests across 3 serverless functions.
 
 **Software Engineer — Innominds Software Pvt. Ltd. (Deputed to CRED)**

@@ -88,10 +88,10 @@ export const experience = [
         duration: "Nov 2026 – Present",
         location: "Columbus, OH",
         description: [
-            "Built and deployed an event-driven meeting-ingestion pipeline using Supabase Edge Functions (Deno), PostgreSQL, Cron Jobs, TypeScript, REST Webhooks, and the Claude API, automating CRM activity logging and follow-up task generation, reducing manual post-meeting data entry by (≈ 80–90%) with notes logged within 5 minutes of recording.",
+            "Built and deployed an event-driven meeting-ingestion pipeline integrating the Granola API, using Supabase Edge Functions, PostgreSQL, Cron Jobs, TypeScript, REST Webhooks, and the Claude API, automating CRM activity logging and follow-up task generation, reducing manual post-meeting data entry by (≈ 80–90%) with notes logged within 5 minutes of recording.",
             "Implemented secure multi-user API key management (Supabase Vault), idempotent processing, row-level security, privacy controls, and scheduled batch jobs, validated with 135 automated unit and integration tests across 3 serverless functions.",
         ],
-        tech: ["TypeScript", "Supabase", "Deno", "PostgreSQL", "Claude API", "Webhooks", "Cron Jobs", "Row-Level Security"],
+        tech: ["TypeScript", "Supabase", "Deno", "Granola API", "PostgreSQL", "Claude API", "Webhooks", "Cron Jobs", "Row-Level Security"],
     },
     {
         company: "Innominds Software Pvt. Ltd. (Deputed to CRED)",
